@@ -7,6 +7,23 @@ BODY:
 - Designed, routed, and fabricated multilayer PCBs integrating 16 ADS1299 ADCs with ESP32-P4 microcontrollers for high-SNR neural signal acquisition
 - Implementing an embedded network synchronizing ESP microcontrollers to stream data across all 128 EEG electrode channels  
 ---
+TITLE: Watch
+SUBTITLE: Personal Project
+DATE: June 2026 - Present
+PHOTO: WatchPCB.png
+BODY:
+- Designed ultra-low power wearable small form factor watch
+- 45 mm at widest point 
+- Specs:
+    - nRF52840 microcontroller
+    - SHTC3 temp/humidity sensor
+    - LSM6DSOTR accelerometer/gyroscope
+    - LIS2MDL compass/magnetometer
+    - BMP390 barometer/altimeter
+    - OPT3001 light sensor
+    - LS010B7DH04 screen
+- 2+ week battery life on 150 mAh battery
+---
 TITLE: Sensors Team
 SUBTITLE: Biomechanics Team - Purdue Medical Innovation Networking Design
 DATE: Aug 2025 - May 2026
